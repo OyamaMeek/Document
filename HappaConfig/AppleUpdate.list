@@ -1,0 +1,10 @@
+# Apple OCSP 吊销状态查询
+# 如需单独拒绝 OCSP，在引用本规则集之前声明 DOMAIN,ocsp.apple.com,REJECT。
+DOMAIN,ocsp.apple.com
+
+# 系统更新域名，引用时指定 Apple Update，切换到 REJECT 后拦截。
+DOMAIN,ns.itunes.apple.com
+DOMAIN,appldnld.apple.com
+DOMAIN,mesu.apple.com
+DOMAIN,xp.apple.com
+DOMAIN,gdmf.apple.com
